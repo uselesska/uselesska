@@ -11,6 +11,7 @@
 | [Радар влияния](https://github.com/uselesska/alpha_pokemons) | Go API для новостной ленты, карточек и чата. Интеграция с Python-сервисом и обработка версий новостей. **3-е место на хакатоне «Альфа-Будущее».** | Go, PostgreSQL, OpenAPI, SSE |
 | [Avito Barter Chain](https://github.com/Team-38-aka-Sloptsy/Avito-barter-chain) | Авторизация, отзывы и фоновая публикация отзывов для сервиса цепочного обмена вещами. **Полуфинал «Лаборатории кода Авито».** | Go, chi, PostgreSQL, pgx, JWT, bcrypt |
 | [Gopherledger](https://github.com/uselesska/gopherledger) | Учебный сервис лояльности с регистрацией, обработкой заказов, начислением и списанием баллов. | Go, net/http, goroutines, in-memory хранилище |
+| [Планировщик задач для студентов](https://github.com/uselesska/student-planner-api) | API личного расписания с JWT, задачами и импортом праздников, прогноза погоды и новостей. | Python, FastAPI, MongoDB, HTTPX |
 
 ## Навыки
 
